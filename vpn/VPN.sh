@@ -1,7 +1,7 @@
 #!/bin/zsh
 
 VPN_NAME="$1"
-VPN_DIR="/home/imawr/OpenVpn"
+VPN_DIR="~/Downloads" #Указываем любую папку с конфигами
 
 
 echo "Какое действие совершим?"
